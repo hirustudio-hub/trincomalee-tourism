@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>
+            Destinations
+        </title>
+    </head>
+    
+    <body >
+        
+<h1 >🎯 Destinations...</h1>
+
+<br>
+
+<h2>1<sup>st</sup> Package :Two-day trip</h2>
+
+<ul>
+
+    <li>Nilaveli Beach</li>
+    <li>Pigeon Island National Park</li>
+    <li>Fort Frederick </li>
+    <li>Thirukoneswaram Kovil</li>
+    <li>Kanniya Hot Springs</li>
+    <li>Trincomalee Harbour </li>
+
+    </ul>
+
+<h2>2<sup>nd</sup> Package : Three-day trip</h2>
+
+
+    <li>Nilaveli Beach</li>
+    <li>Uppuveli Beach</li>
+    <li>Dutch Bay Beach</li>
+    <li>Pigeon Island National Park</li>
+    <li>Marble Beach</li>
+    <li>Seruwila Mangala Raja Maha Vihara</li>
+    <li>Velgam Vehera Buddhist Temple</li>
+    <li>Thirukoneswaram Kovil</li>
+</ul>
+
+
+
+</body>
+</html>
